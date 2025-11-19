@@ -1,0 +1,2 @@
+# quicgameid
+its good
